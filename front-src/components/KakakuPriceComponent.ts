@@ -20,6 +20,7 @@ const ITEMS: readonly KakakuItem[] = [
 	{ id: 'K0001697108', label: 'K0001697108(MainMemory, 64GB*4, 48000)' },
 	{ id: 'K0001656656', label: 'K0001656656(NVMe,8TB)' },
 	{ id: 'K0001708193', label: 'K0001708193(NVMe,8TB)' },
+	{ id: 'K0001764413', label: 'K0001764413(HDD,32TB,ST32000NT000)' },
 ];
 
 const CACHE_KEY_PREFIX = 'kakaku_price_';
