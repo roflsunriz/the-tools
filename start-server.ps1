@@ -55,7 +55,7 @@ function Test-BuildUptodate {
         (Join-Path -Path $PSScriptRoot -ChildPath 'server-src')
     )
     $rootConfigs = @(
-        'vite.config.ts', 'tsconfig.json', 'tsconfig.server.json',
+        'vite.config.mts', 'tsconfig.json', 'tsconfig.server.json',
         'package.json', 'bun.lock'
     ) | ForEach-Object { Join-Path -Path $PSScriptRoot -ChildPath $_ }
 

@@ -116,7 +116,12 @@ function ConvertFrom-Pm2JsonOutput {
 
         $rawApps = $null
         try {
-            $convertedApps = $candidate | ConvertFrom-Json -ErrorAction Stop
+            if ($PSVersionTable.PSVersion.Major -ge 6) {
+                $convertedApps = $candidate | ConvertFrom-Json -AsHashtable -ErrorAction Stop
+            }
+            else {
+                $convertedApps = $candidate | ConvertFrom-Json -ErrorAction Stop
+            }
             $rawApps = @()
             if ($null -ne $convertedApps) {
                 $rawApps = @($convertedApps)
