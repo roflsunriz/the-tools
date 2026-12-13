@@ -6,13 +6,19 @@
 
 ## [Unreleased]
 
+### Added
+
+- 価格推移タブの対象商品に Seagate IronWolf Pro `ST32000NT000`（価格.com ID `K0001764413`）を追加し、32TB HDDの価格履歴を確認できるようにした。
+
 ### Fixed
 
+- PowerShell 7+ (`pwsh.exe`) で `pm2 jlist` の大文字小文字のみ異なるキーにより起動・停止スクリプトのJSON解析が失敗していた問題を修正し、`start-server.ps1` の更新検知対象も `vite.config.mts` へ合わせた。
 - READMEでfindings.mdへの案内に置き換わっていた本文を復元し、構成・開発・検証の説明をREADMEから直接読めるようにした。移動後のREADME更新は保持した。
 
 
 ### Security
 
+- `cross-spawn`、`glob`、`minimatch`、`terser` の既知の脆弱性を解消するため、依存関係とロックファイルを更新し、未使用の `vite-plugin-legacy` 削除と上流解消済み `minimatch` override の解除を行った。
 - body-parser、qs、minimatch、serialize-javascriptの既知の脆弱性を解消するため、間接依存を修正版へ更新した。
 - source-map-jsのサービス妨害脆弱性を解消するため、PostCSSを修正版を参照する8.5.29へ更新し、nanoidの固定版とBunロックファイルも更新した。
 - 開発依存の brace-expansion によるCI監査失敗を解消するため、既存5系overrideを修正版5.0.12へ更新し、Bunのロックファイルを再生成した。監査条件と製品テストは維持した。
