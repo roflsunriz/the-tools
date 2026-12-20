@@ -1,0 +1,5 @@
+[lint]
+ignorePatterns = ["node_modules/", "server-dist/", "frontend-dist/", "server-src/server.js", "**/*.d.ts"]
+
+[lint.rules]
+"@typescript-eslint/no-unused-vars" = ["warn", { argsIgnorePattern = "^_", varsIgnorePattern = "^_" }]

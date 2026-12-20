@@ -6,8 +6,8 @@
 ## 前提
 
 - PowerShell 5.1以上
-- Bun 1.3.8
-- Node.js 20.19以上の20系、22.13以上の22系、または24以上（ESLintとViteの実行要件を満たす版）
+- Bun 1.5.0
+- Node.js 20.19以上の20系、22.13以上の22系、または24以上（Viteの実行要件を満たす版）
 
 ## 更新
 
@@ -62,6 +62,6 @@ CI 完了より Dependabot の分類が遅れる場合は、`callback_workflow_f
 
 ## TypeScript・Viteの互換性（2026-10-12確認）
 
-typescript-eslint 8.71.1はTypeScript 7を扱えないため、TypeScriptは対応範囲内の6.0.3（`~6.0.3`）を使います。更新時はパーサーの対応範囲とlintの実行結果を確認し、対応範囲を超える版へ変更しないでください。
+TypeScript 7.1では`tsc`を直接使い、Bun 1.5のネイティブlint／formatで静的検査します。更新時は型検査、native lint、format、テスト、buildを実行してください。
 
 サーバーの型チェック・ビルドには `tsconfig.server.json` のNode16モジュール解決を使います。Vite 8の設定は `vite.config.mts` を正本とし、`build.rolldownOptions` で入力ページを指定します。設定変更後はlint・型チェック・ビルドと、時差変換の時刻ピッカーを確認してください。

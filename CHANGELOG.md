@@ -6,6 +6,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- TypeScriptを7.1系、Bunを1.5.0へ更新し、ESLintをBunネイティブlintへ移行した。Bunネイティブformatterの確認・適用スクリプトを追加した。
+
 ### Added
 
 - 価格推移タブの対象商品に Seagate IronWolf Pro `ST32000NT000`（価格.com ID `K0001764413`）を追加し、32TB HDDの価格履歴を確認できるようにした。
